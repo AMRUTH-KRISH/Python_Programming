@@ -6,8 +6,9 @@ for i in l:
         even.append(i)
     else:
         odd.append(i)
-print(even)
-print(odd)
-print(len(even))
-print(len(odd))
+print("Number of Even numbers:" ,len(even))
+print("Even Numbers: ",even)
+print("Number of Odd numbers:" ,len(odd))
+print("Odd Numbers: ",odd)
+
       
